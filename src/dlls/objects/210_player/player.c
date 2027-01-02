@@ -10066,7 +10066,7 @@ void player_Func_1D4E0(Object* player, s32 arg1) {
 }
 
 // offset: 0x1D588 | func: 193 | export: 35
-s32 player_Func_1D588(s32 player) {
+s32 player_Func_1D588(Object* player) {
     return 1;
 }
 

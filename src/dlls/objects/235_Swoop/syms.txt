@@ -1,0 +1,40 @@
+.text = 0x0:
+Swoop_func_0 = 0x0;
+Swoop_ctor = 0x80;
+Swoop_dtor = 0xC0;
+Swoop_obj_Setup = 0xCC;
+Swoop_func_230 = 0x230;
+Swoop_func_344 = 0x344;
+Swoop_obj_Control = 0x494;
+Swoop_obj_Update = 0x7CC;
+Swoop_func_840 = 0x840;
+Swoop_func_9AC = 0x9AC;
+Swoop_func_B9C = 0xB9C;
+Swoop_obj_Print = 0xF0C;
+Swoop_obj_Free = 0x11D4;
+Swoop_obj_GetModelFlags = 0x1278;
+Swoop_obj_GetDataSize = 0x1288;
+Swoop_func_129C = 0x129C;
+Swoop_func_1714 = 0x1714;
+Swoop_func_17F0 = 0x17F0;
+Swoop_func_1BE0 = 0x1BE0;
+Swoop_func_1CC0 = 0x1CC0;
+Swoop_func_1E74 = 0x1E74;
+Swoop_func_2058 = 0x2058;
+Swoop_func_2880 = 0x2880;
+Swoop_func_2A94 = 0x2A94;
+Swoop_func_2BC4 = 0x2BC4;
+Swoop_func_2CFC = 0x2CFC;
+Swoop_func_2E64 = 0x2E64;
+
+.rodata = 0x2F98:
+
+.data = 0x2FE8:
+data_0 = 0x0; // absolute:0x2FE8
+data_1C = 0x1C; // absolute:0x3004
+data_20 = 0x20; // absolute:0x3008
+data_28 = 0x28; // absolute:0x3010
+
+.bss = 0x3038:
+bss_0 = 0x0; // absolute:0x3038
+bss_1C = 0x1C; // absolute:0x3054

@@ -428,7 +428,7 @@ DLL_INTERFACE(DLL_210_Player) {
     /*32*/ u8 (*Func32)(Object* player);
     /*33*/ void (*Func33)(Object* player, s32 arg1);
     /*34*/ s32 (*Func34)(Object* player);
-    /*35*/ s32 (*Func35)(s32 player);
+    /*35*/ s32 (*Func35)(Object* player);
     /*36*/ u8 (*Func36)(Object* player, f32* arg1);
     /*37*/ void (*Func37)(Object* player, s32 arg1);
     /*38*/ s32 (*GetSpiritBits)(Object* player, s32 mask); //Get Krazoa Spirit bit value (see PlayerSpirit enum)
